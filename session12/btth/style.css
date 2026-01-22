@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f4f7fc;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  background-color: #0d67ed;
+  padding: 20px;
+}
+h1 {
+  color: white;
+}
+header input {
+  width: 30%;
+  height: auto;
+  padding: 10px;
+  border-radius: 20px;
+  opacity: 0.5;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 10px;
+}
+
+.say_hi {
+  width: 80%;
+  margin: 30px auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  background-color: white;
+}
+.say_hi .tien_do {
+  display: flex;
+  flex-direction: column;
+}
+section {
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+}
+.image {
+  width: 100%;
+}
